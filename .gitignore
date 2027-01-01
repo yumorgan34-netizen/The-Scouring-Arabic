@@ -1,0 +1,12 @@
+# Packages & binaries are uploaded to Releases only
+*.zip
+*.exe
+*.dll
+*.7z
+*.rar
+
+# Local tools
+__pycache__/
+*.pyc
+.vscode/
+.idea/
